@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#22A447",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.pablo.sohoje",
+      "predictiveBackGestureEnabled": false
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.pablo.sohoje",
+      "supportsTablet": true
+    },
+    "name": "Só Hoje",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "color": "#22A447",
+          "defaultChannel": "lembrete-diario",
+          "enableRemoteNotifications": false
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FAFAF7",
+          "image": "./assets/icon.png",
+          "imageWidth": 200
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Só Hoje acessa suas fotos para você escolher a logo da empresa.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "sohoje",
+    "slug": "so-hoje",
+    "userInterfaceStyle": "light",
+    "version": "1.2.1",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
